@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">STUDENT TOOLKIT</p>
+      <h1>My Study Planner</h1>
+      <p class="subtitle">Plan your tasks, stay organised, and make progress every day.</p>
+    </header>
+
+    <section class="add-task card">
+      <h2>Add a study task</h2>
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="e.g. Revise Engineering Maths" required>
+        <select id="subject-select" aria-label="Choose subject">
+          <option value="General">General</option>
+          <option>Mathematics</option>
+          <option>Programming</option>
+          <option>Physics</option>
+          <option>English</option>
+        </select>
+        <button type="submit">Add task</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="task-heading">
+        <h2>My tasks</h2>
+        <span id="task-count">0 tasks</span>
+      </div>
+      <ul id="task-list" aria-live="polite"></ul>
+      <p id="empty-message">No tasks yet. Add your first study task above!</p>
+    </section>
+
+    <footer>Built with HTML, CSS and JavaScript · Your tasks stay in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
